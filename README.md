@@ -1,6 +1,5 @@
 # Job Market Skill Trends Analytics (Data Engineering + NLP)
-Minor project – B.Tech AIML, Jagannath University. Author: Pradeepta Priyadarshini Bhanja. Guide: Himanshu Sharma.
-
+Author: Pradeepta Priyadarshini Bhanja
 ## Run (3 commands)
 ```
 pip install -r requirements.txt
