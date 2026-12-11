@@ -1,0 +1,10 @@
+{
+  "raw_rows": 1260,
+  "duplicates_removed": 60,
+  "missing_description": 40,
+  "rows_dropped_no_description": 40,
+  "missing_location_filled": 29,
+  "unknown_titles_dropped": 0,
+  "clean_rows": 1160,
+  "skill_links": 5853
+}
