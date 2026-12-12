@@ -21,7 +21,3 @@ streamlit run app.py          # opens the dashboard in your browser
 ## Using a real dataset
 Put a CSV at `data/raw_jobs.csv` with columns: job_id, title, company, location, experience, description, posted_date, then run `python etl.py`.
 
-## Deviations from synopsis (state these in your viva)
-- SQLite is used instead of PostgreSQL/MySQL (same 3-table schema, zero setup).
-- Regex + dictionary NLP only; spaCy/NLTK not required.
-- The bundled data is **synthetic** – findings reflect the generator, not the real market.
